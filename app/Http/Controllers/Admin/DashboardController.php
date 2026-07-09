@@ -22,7 +22,7 @@ class DashboardController extends Controller
 
         $recentScreenings = ScreeningHistory::with('user')
             ->orderBy('created_at', 'desc')
-          
+
             ->get();
 
         return view('admin.dashboard', compact('stats', 'recentScreenings'));
